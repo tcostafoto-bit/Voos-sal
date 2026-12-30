@@ -2195,5 +2195,17 @@
       "codigo": "MUC",
       "total": 476
     }
+  },
+  {
+    "data": "2026-12-30T15:54:32.042Z",
+    "datas": {
+      "ida": "2027-07-08",
+      "volta": "2027-07-11"
+    },
+    "destinos": {
+      "MUC": null,
+      "SZG": null
+    },
+    "melhor": null
   }
 ]
